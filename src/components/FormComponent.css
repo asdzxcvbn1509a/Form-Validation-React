@@ -1,0 +1,221 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    min-width: 420px;
+    padding: 40px 30px;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form {
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin: 0 0 30px 0;
+    color: #333;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.form-control {
+    position: relative;
+    margin-bottom: 20px;
+    padding-bottom: 0;
+}
+
+.form-control label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+}
+
+.form-control input {
+    display: block;
+    border: 2px solid #e0e0e0;
+    outline: none;
+    border-radius: 8px;
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.form-control input:focus {
+    border-color: #667eea;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-control input:hover {
+    border-color: #d0d0d0;
+}
+
+.form-control input[style*="borderColor: green"] {
+    border-color: #10b981 !important;
+    background-color: #f0fdf4;
+}
+
+.form-control input[style*="borderColor: red"] {
+    border-color: #ef4444 !important;
+    background-color: #fef2f2;
+}
+
+.form button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 28px;
+    border: none;
+    display: block;
+    padding: 13px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.form button:active {
+    transform: translateY(0);
+}
+
+small {
+    color: #ef4444;
+    font-size: 13px;
+    display: block;
+    margin-top: 6px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-4px);
+    }
+
+    75% {
+        transform: translateX(4px);
+    }
+}
+
+/* Tablet & smaller devices */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 35px 25px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .form-control {
+        margin-bottom: 18px;
+    }
+
+    .form-control input {
+        padding: 11px 12px;
+        font-size: 16px;
+        /* Prevents zoom on iOS */
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+        min-height: auto;
+    }
+
+    .container {
+        padding: 30px 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        margin-bottom: 16px;
+    }
+
+    .form-control label {
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .form-control input {
+        padding: 11px 12px;
+        font-size: 16px;
+        border-radius: 6px;
+    }
+
+    .form button {
+        padding: 12px 18px;
+        font-size: 15px;
+        margin-top: 24px;
+        border-radius: 6px;
+    }
+
+    small {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+}
